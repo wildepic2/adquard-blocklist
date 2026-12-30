@@ -1,0 +1,627 @@
+[Adblock Plus 2.0]
+! Title: Comprehensive Blocklist — Conspiracy, Right-Wing, Extremist, Disinfo (DACH+HU+US+UK+INT)
+! Description: Umfassende Blockliste: Verschwörungsseiten, Esoterik/Schwurbel, rechte Medien, Boulevard, Websites extremistischer Parteien, staatliche Propaganda und dokumentierte Falschmeldungs-/Clickbait-Seiten
+! Version: 2.0.0
+! Last updated: 2026-12-30
+! Scope: Curated expansion of the supplied v1 list; all supplied rules and the Tinder exception are preserved.
+! Additions exclude official/civic/general-interest sites, ordinary mainstream outlets, parked/hijacked domains and unverified bulk-list imports.
+! Editorial warning: political categorization is not a claim that every article or user is false, extremist or harmful.
+! Domain rules block entire sites and usually their subdomains; broad supplied rules such as yahoo.com, msn.com, rumble.com and harrypotter.com have a large blast radius.
+! State media entries denote state ownership/control or documented state alignment, not automatic falsity of every report.
+! Gender-critical entries are an editorial category; SPLC anti-LGBTQ designation is claimed only in the explicitly marked subsection.
+! Evidence sources accessed 2026-12-30: Belltower.News, Correctiv, Psiram, Kontrast, DÖW, stopptdierechten.at, ISD, AP, PolitiFact, Snopes, Full Fact, MBFC, SPLC and official outlet sites.
+! Source index: https://www.splcenter.org/resources/extremist-files/ | https://www.isdglobal.org/ | https://correctiv.org/ | https://belltower.news/ | https://kontrast.at/ | https://www.doew.at/
+
+! ===== 0. Supplied exception and uncategorized supplied rule =====
+@@||tinder.com^
+||single-baltic-lady.com^
+! ===== 1. Verschwörungs-/Schwurbel-Seiten (DACH) =====
+||rubikon.news^
+||manova.news^
+||rubikon-verlag.ch^
+||kenfm.de^
+||apolut.net^
+||kla.tv^
+||epochtimes.de^
+||contra-magazin.com^
+||pravda-tv.com^
+||bewusst.tv^
+||traeumt-welt.de^
+||nauchrichten.world^
+||uncut-news.ch^
+||alles-schall-und-rauch.blogspot.com^
+||quer-denken.tv^
+||free21.org^
+||wochenbrief.com^
+||accessconsciousness.com^
+||anti-spiegel.ru^
+||nachdenkseiten.de^
+||tkp.at^
+||auf1.tv^
+||barsinbusiness.com^
+
+! --- Additions — documented DACH conspiracy / pseudoscience / health misinformation ---
+! Classifications are attributed to Correctiv, Tagesschau Faktenfinder, Psiram, Belltower.News, SRF and related sources.
+||nexus-magazin.de^
+||raum-und-zeit.com^
+||kopp-verlag.de^
+||kopp-report.de^
+||eike-klima-energie.eu^
+||mwgfd.org^
+||aerzte-fuer-aufklaerung.de^
+||elternstehenauf.de^
+||impfkritik.de^
+||corona-ausschuss.de^
+||nuoviso.tv^
+||multipolar-magazin.de^
+||mmnews.de^
+||querdenken-711.de^
+||qs24.tv^
+||zgif.ch^
+||massvoll.swiss^
+||verfassungsfreunde.ch^
+||wirbestimmen.ch^
+! ===== 2. Rechte / rechtspopulistische Medien & Boulevard (DE) =====
+||pi-news.net^
+||compact-online.de^
+||jungefreiheit.de^
+||reitschuster.de^
+||tichyseinblick.de^
+||achgut.com^
+||achgut.de^
+||preussische-allgemeine.de^
+||anonymousnews.co^
+||philosophia-perennis.info^
+||marschkompass.de^
+||nius.de^
+||pleiteticker.de^
+||sezession.de^
+||bild.de^
+||bz-berlin.de^
+
+! --- Additions — documented German right-wing media and publishers ---
+! Sources include Belltower.News, apabiz, Correctiv and the ISD German far-right ecosystem report.
+||journalistenwatch.com^
+||freiewelt.net^
+||deutsche-wirtschafts-nachrichten.de^
+||deutsche-stimme.de^
+||blauenarzisse.de^
+||antaios.de^
+||jungeuropa.de^
+||staatspolitik.de^
+! ===== 3. Rechte Medien (AT / CH) =====
+||wochenblick.at^
+||exxpress.at^
+||express.at^
+||unzensuriert.at^
+||report24.news^
+||allesroger.at^
+||derstatus.at^
+||heimatkurier.at^
+||info-direkt.eu^
+||zurzeit.at^
+||weltwoche.ch^
+||neumond.ch^
+
+! --- Additions — documented Austrian / Swiss right-wing and FPÖ/SVP-network media ---
+! Affiliation and classification are distinct; sources include Kontrast, stopptdierechten.at, DÖW and Correctiv.
+||freilich-magazin.com^
+||erstaunlich.at^
+||unser-mitteleuropa.com^
+||unsertirol24.com^
+||frankundfrei.online^
+||andreas-unterberger.at^
+||abendland.at^
+||dereckart.at^
+||nfz.at^
+||austriafirst.at^
+||rtv.news^
+! ===== 4. Österreich / Schweiz: Boulevard / Tabloids =====
+||krone.at^
+||heute.at^
+||oe24.at^
+||blick.ch^
+||blick.com^
+! ===== 5. Ungarn: rechts / ehemals regierungsnah / rechtsextrem =====
+||origo.hu^
+||magyarnemzet.hu^
+||magyarnemzet.com^
+||demokrata.hu^
+||magyarhirlap.hu^
+||pestisracok.hu^
+||888.hu^
+||mandiner.hu^
+||vadhajtasok.hu^
+||ripost.hu^
+||hirado.hu^
+||kuruc.info^
+||barikad.com^
+||index.hu^
+||borsonline.hu^
+||metropol.hu^
+||hirtv.hu^
+||tv2.hu^
+
+! --- Additions — verified Hungarian right-wing / formerly government-aligned outlets ---
+! After the April 2026 election and June 2026 media reform, these are labeled right-wing / formerly government-aligned, not automatically currently government-aligned.
+! Ownership/alignment sources include KESMA portfolio reporting, Atlatszo, State Media Monitor and current official-site checks.
+||figyelo.hu^
+||nemzetisport.hu^
+||vg.hu^
+||szabadfold.hu^
+||radio1.hu^
+||hirfm.hu^
+||kisalfold.hu^
+||haon.hu^
+||delmagyar.hu^
+||beol.hu^
+||hungarianconservative.com^
+||hungarytoday.hu^
+||alfahir.hu^
+
+! --- Additions — documented Hungarian radical-right media ---
+! Magyar Forum is a historic radical-right outlet; the domain was verified live but its historical status is noted.
+||magyarjelen.hu^
+||szentkoronaradio.hu^
+||magyarforum.hu^
+! ===== 6. Websites rechtsextremer / radikal rechter Parteien =====
+||afd.de^
+||npd.de^
+||die-heimat.de^
+||die-rechte.de^
+||dritter-weg.de^
+||fpoe.at^
+||fpoe-stmk.at^
+||mihazank.hu^
+||pnos.ch^
+||fidesz.hu^
+
+! --- Additions — classified radical-right organizations and documented affiliates ---
+! Only organizations with a cited authority classification or explicit documented affiliation are included.
+||einprozent.de^
+||identitaere-bewegung.de^
+||freie-sachsen.de^
+||atterseekreis.at^
+||identitaere-bewegung.at^
+||unseroesterreich.at^
+||hvim.hu^
+||betyarsereg.hu^
+! ===== 7. US rechte / rechtspopulistische Medien (Äquivalente zu 2) =====
+||breitbart.com^
+||dailycaller.com^
+||newsmax.com^
+||thefederalist.com^
+||townhall.com^
+||wnd.com^
+||americanthinker.com^
+||pjmedia.com^
+||redstate.com^
+||theblaze.com^
+||nationalreview.com^
+||foxnews.com^
+||oann.com^
+||westernjournal.com^
+||epochtimes.com^
+||ntd.com^
+||thepostmillennial.com^
+||justthenews.com^
+
+! --- Additions — direct affiliates of supplied US right-wing media networks ---
+! Ordinary conservative and mainstream outlets were deliberately excluded from the additions.
+||soundofhope.org^
+||newsbusters.org^
+||dailysignal.com^
+! ===== 8. US Verschwörungs-/Fringe-Seiten & Alt-Video (Äquivalente zu 1) =====
+||infowars.com^
+||thegatewaypundit.com^
+||zerohedge.com^
+||naturalnews.com^
+||worldtruth.tv^
+||beforeitsnews.com^
+||yournewswire.com^
+||trueactivist.com^
+||americanlookout.com^
+||21stcenturywire.com^
+||corbettreport.com^
+||prisonplanet.com^
+||wearechange.org^
+||nowtheendbegins.com^
+||thefreethoughtproject.com^
+||collective-evolution.com^
+||sott.net^
+||americasfrontlinenews.com^
+||revolver.news^
+||rumble.com^
+||bitchute.com^
+||odysee.com^
+
+! --- Additions — documented US health / COVID misinformation ---
+! Sources include AP, NewsGuard, Science-Based Medicine and named fact-checkers.
+||mercola.com^
+||childrenshealthdefense.org^
+||thehighwire.com^
+||icandecide.org^
+||nvic.org^
+||healthimpactnews.com^
+||greenmedinfo.com^
+||thetruthaboutcancer.com^
+||americasfrontlinedoctors.org^
+||worldcouncilforhealth.org^
+||ageofautism.com^
+||drtenpenny.com^
+||physiciansforinformedconsent.org^
+
+! --- Additions — documented conspiracy / climate-contrarian / fringe sites ---
+||climatedepot.com^
+||junkscience.com^
+||geoengineeringwatch.org^
+||technocracy.news^
+||activistpost.com^
+||godlikeproductions.com^
+||disclose.tv^
+||swprs.org^
+||newstarget.com^
+||cfact.org^
+
+! --- Additions — alt-tech platforms linked to the supplied fringe ecosystem ---
+! These are platform-wide blocks, not claims that every user or every item is extremist.
+||truthsocial.com^
+||gettr.com^
+||parler.com^
+||gab.com^
+||brighteon.com^
+||locals.com^
+||lindelltv.com^
+||welcometofrank.com^
+! ===== 9. Staatliche Desinformations-/Propaganda-Outlets =====
+||rt.com^
+||de.rt.com^
+||sputniknews.com^
+||sputnik.de^
+||sna-news.de^
+||press.tv^
+||cgtn.com^
+||tass.com^
+||ria.ru^
+||xinhuanet.com^
+||globaltimes.cn^
+||redfish.media^
+
+! --- Additions — German-language Russian state-aligned outlets ---
+! GlobalBridge was verified live and documented as pro-Kremlin by Swiss reporting.
+! NewsFront/SouthFront suggestions were removed after independent NXDOMAIN checks.
+||globalbridge.ch^
+
+! --- Additions — Russian state-owned / state-controlled media ---
+||tass.ru^
+||rg.ru^
+||vesti.ru^
+||vgtrk.ru^
+||smotrim.ru^
+||1tv.ru^
+||tvzvezda.ru^
+||rbth.com^
+||sputnikglobe.com^
+
+! --- Additions — Chinese state / party media ---
+||news.cn^
+||chinadaily.com.cn^
+||people.com.cn^
+||huanqiu.com^
+||cctv.com^
+||cctvplus.com^
+||cri.cn^
+||china.org.cn^
+||ecns.cn^
+||chinanews.com.cn^
+||cnr.cn^
+
+! --- Additions — Iranian state media ---
+||presstv.co.uk^
+||irna.ir^
+||iribnews.ir^
+||alalam.ir^
+||hispantv.com^
+||parstoday.ir^
+||sahartv.tv^
+
+! --- Additions — Iranian state-aligned / IRGC-affiliated media ---
+! Affiliation is labeled separately from formal state ownership.
+||tasnimnews.ir^
+||farsnews.ir^
+||kayhan.ir^
+||mehrnews.com^
+
+! --- Additions — Belarusian state media ---
+||belta.by^
+||sb.by^
+||news.by^
+||zviazda.by^
+||ont.by^
+
+! --- Additions — North Korean state media / official portals ---
+! Voice of Korea was confirmed through NK Tech Lab; regional egress may prevent access from some networks.
+||kcna.kp^
+||rodong.rep.kp^
+||naenara.com.kp^
+||vok.rep.kp^
+
+! --- Additions — Syrian state media ---
+||sana.sy^
+||thawra.sy^
+
+! --- Additions — Cuban state / party media ---
+||granma.cu^
+||juventudrebelde.cu^
+||cubadebate.cu^
+||acn.cu^
+||prensa-latina.cu^
+||radiorebelde.cu^
+||radiohc.cu^
+
+! --- Additions — Venezuelan / multi-state media ---
+||vtv.com.ve^
+||tves.gob.ve^
+||avn.info.ve^
+||correodelorinoco.gob.ve^
+||telesurtv.net^
+
+! --- Additions — Turkish state / state-controlled media ---
+||trt.net.tr^
+||trthaber.com^
+||trtworld.com^
+||trtarabi.com^
+||trtdeutsch.com^
+||aa.com.tr^
+
+! --- Additions — Gulf state news agencies ---
+! Mainstream state-funded broadcasters with contested editorial independence were deliberately excluded.
+||spa.gov.sa^
+||wam.ae^
+||qna.org.qa^
+||kuna.net.kw^
+||bna.bh^
+||omannews.gov.om^
+
+! --- Additions — Vietnamese state / party media ---
+||vnanet.vn^
+||nhandan.vn^
+||vov.vn^
+||vtv.vn^
+
+! --- Additions — South Asian state media ---
+||app.com.pk^
+||ptv.com.pk^
+||radio.gov.pk^
+||bssnews.net^
+||btv.gov.bd^
+
+! --- Additions — Middle Eastern / African state media ---
+||ahram.org.eg^
+||mena.org.eg^
+||ina.iq^
+||aps.dz^
+||petra.gov.jo^
+||tap.info.tn^
+||ena.et^
+||nta.ng^
+||heraldonline.co.zw^
+||zbc.co.zw^
+||newvision.co.ug^
+||abi.bo^
+
+! --- Additions — other Asian state / party media ---
+||gnlm.com.mm^
+||kpl.gov.la^
+||pasaxon.org.la^
+||akp.gov.kh^
+! ===== 10. Dokumentierte Falschmeldungs-/Clickbait-Seiten =====
+||dailywire.com^
+||ijr.com^
+||lifesitenews.com^
+||blazingcatfur.blogspot.com^
+
+! --- Additions — currently verified documented fake-news / clickbait sites ---
+! Satire and ordinary partisan outlets are excluded; sources include PolitiFact, Snopes, Full Fact and MBFC.
+||realrawnews.com^
+||thepeoplesvoice.tv^
+||theexpose.uk^
+||vtforeignpolicy.com^
+||wakingtimes.com^
+! ===== 11. MSN / Clickbait-Aggregatoren / Boulevard (US) =====
+||yahoo.com^
+||aol.com^
+||dailymail.co.uk^
+||buzzfeednews.com^
+||huffpost.com^
+||msn.com^
+! ===== 12. UK rechte / Boulevard =====
+||express.co.uk^
+||thesun.co.uk^
+||dailystar.co.uk^
+||spiked-online.com^
+||guidofawkes.com^
+||gbnews.uk^
+||talktv.co.uk^
+
+! --- Additions — documented UK right-wing / contrarian outlets ---
+! Mainstream center-right newspapers and ordinary conservative magazines were deliberately excluded.
+||order-order.com^
+||ukcolumn.org^
+||off-guardian.org^
+
+! ===== 13. Dokumentierte extremistische / hasserfüllte / belästigende Websites (INT) =====
+
+! --- Additions — SPLC/ADL-documented extremist and hate sites ---
+! Designations are attributed to the cited source; see https://www.splcenter.org/resources/extremist-files/
+||stormfront.org^
+||amren.com^
+||counter-currents.com^
+||therightstuff.biz^
+||theoccidentalobserver.net^
+||patriotfront.us^
+||jihadwatch.org^
+||frontpagemag.com^
+||gellerreport.com^
+||oathkeepers.info^
+||halturnerradioshow.com^
+||castrum.at^
+||fiume-magazin.com^
+||ares-verlag.com^
+
+! --- Additions — extremist-associated / harassment platforms ---
+! Platform-wide blocks; these entries are not assertions about every user or post.
+||8kun.top^
+||kiwifarms.net^
+
+! ===== Anti-LGBTQ / Anti-Trans / Gender-Kritische Seiten (FINAL) =====
+! --- International (EN) ---
+||reduxx.info^
+||4thwavenow.com^
+||genspect.org^
+||segm.org^
+||lgballiance.org.uk^
+||transgendertrend.com^
+||womensdeclaration.com^
+||quillette.com^
+||unherd.com^
+||sexandgenderintro.com^
+||partnersforethicalcare.com^
+||whosebodyisit.com^
+||genderidentitywatch.com^
+||gendertrender.wordpress.com^
+||gendertrending.com^
+||fairplayforwomen.com^
+||sexmatters.org^
+||getthelout.org.uk^
+||forwomen.scot^
+||forwomentscotland.com^
+||standingforwomen.com^
+||ovarit.com^
+||womansplaceuk.org^
+||femelliste.com^
+||heterodoxacademy.org^
+||parentsofrogdkids.com^
+||ourduty.org^
+||canadiangenderreport.ca^
+||observatoirepetitesirene.org^
+||cardinalsupportnetwork.org^
+||bayswatersupport.org.uk^
+||rogdboys.org^
+||therapyfirst.org^
+||detransvoices.org^
+||detranshelp.org^
+||piqueresproject.com^
+||detransinfo.se^
+||detransadv.com^
+||lostintransition.info^
+||baseddetransnetwork.org^
+||genderhealthquery.com^
+||genderdysphoriasupportnetwork.com^
+||beyondtrans.org^
+||gendercriticalresources.com^
+||stoptransingkids.com^
+||stoptheharmdatabase.com^
+||rethinkime.org^
+||thoughtfultherapists.org^
+||inspiredteentherapy.com^
+! --- Deutschland ---
+||emma.de^
+||gendercritical.blogspot.com^
+||transcritical.wordpress.com^
+||maninthmiddle.blogspot.com^
+||jungsundmaedchen.wordpress.com^
+||transteens-sorge-berechtigt.net^
+! --- Österreich ---
+||eggoe.at^
+||rogdoe.at^
+||sexualerziehung.at^
+||familienallianz.net^
+||teenstar.at^
+||familienforum.at^
+! --- Schweiz ---
+||amqg.ch^
+||amqg-aufg.org^
+! --- Belgien / Brasilien / Kanada / Frankreich / NZ / Norwegen / Schweden ---
+||cryforrecognition.be^
+||nocorpocerto.net^
+||corpocerto.com.br^
+||reseau-esi.com^
+||ypomoni.org^
+||resistgendereducation.nz^
+||aotearoasupport.nz^
+||letkidsbekids.nz^
+||genid.no^
+||genid.se^
+||genderpunt.nl^
+||voorzij.nl^
+! --- Ungarn ---
+||forbidden-colours.com^
+||ellenpont.hu^
+||vdta.hu^
+||vdtablog.hu^
+! --- Anti-LGBTQ-Organisationen (SPLC/EPF-dokumentiert) ---
+||adfinternational.org^
+||citizengo.org^
+||ordoiuris.pl^
+||frc.org^
+||focusonthefamily.com^
+||afa.net^
+||lc.org^
+||teenstar.org^
+||demo-fuer-alle.de^
+||demofueralle.blog^
+||familien-schutz.de^
+||xn--aufgeklrt-12a.info^
+! --- Harry Potter gives money to JK Rowling what support anti trans campaigns ---
+||harrypotter.com^
+
+! --- Additions — named-monitor documented anti-LGBTQ organizations ---
+! SPLC, GLAAD, GPAHE, Hope not Hate and Anti-Hate Network documentation is attributed; their designations are contested and are not interchangeable.
+||adflegal.org^
+||acpeds.org^
+||gaysagainstgroomers.com^
+||c-fam.org^
+||familywatch.org^
+||unitedfamilies.org^
+||massresistance.org^
+||pacificjustice.org^
+||profam.org^
+||illinoisfamily.org^
+||lafamilyforum.org^
+||familyresearchinst.org^
+||ruthinstitute.org^
+||defendinged.org^
+||core-issues.org^
+||livingwaters.com^
+||christian.org.uk^
+||christianconcern.com^
+||familyeducationtrust.org.uk^
+||ionainstitute.ie^
+||acl.org.au^
+||campaignlifecoalition.com^
+||provitaefamiglia.it^
+||generazionefamiglia.it^
+||stopseksualizacji.pl^
+||uimeobitelji.net^
+||familyfirst.org.nz^
+||lesyndicatdelafamille.fr^
+
+! --- Additions — individual extremist-file profile, not a group hate-group designation ---
+! Libs of TikTok is included because SPLC profiles founder Chaya Raichik; this is not an SPLC group hate-group designation.
+||libsoftiktok.com^
+
+! --- Additions — DACH organizations documented by German-language research monitors ---
+! These are Diskursatlas/official-source documentation, not SPLC or GPAHE hate-group designations.
+||ehefamilieleben.wordpress.com^
+||zivilekoalition.de^
+||rettet-die-familie.de^
+||stiftung-familienwerte.de^
+||forum-deutscher-katholiken.de^
+||fraufamiliefreiheit.de^
+||elternaktion.de^
+||schutzinitiative.ch^
+
+! --- Additions — European anti-gender networks ---
+! European Dignity Watch is documented in European Parliament materials; this is an advocacy classification, not a hate-group designation.
+||europeandignitywatch.org^
