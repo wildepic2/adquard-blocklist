@@ -1,15 +1,15 @@
 [Adblock Plus 2.0]
 ! Title: Comprehensive Blocklist — Conspiracy, Right-Wing, Extremist, Disinfo (DACH+HU+US+UK+INT)
 ! Description: Umfassende Blockliste: Verschwörungsseiten, Esoterik/Schwurbel, rechte Medien, Boulevard, Websites extremistischer Parteien, staatliche Propaganda und dokumentierte Falschmeldungs-/Clickbait-Seiten
-! Version: 2.0.0
-! Last updated: 2026-12-30
+! Version: 2.1.0
+! Last updated: 2026-12-31
 ! Scope: Curated expansion of the supplied v1 list; all supplied rules and the Tinder exception are preserved.
 ! Additions exclude official/civic/general-interest sites, ordinary mainstream outlets, parked/hijacked domains and unverified bulk-list imports.
 ! Editorial warning: political categorization is not a claim that every article or user is false, extremist or harmful.
 ! Domain rules block entire sites and usually their subdomains; broad supplied rules such as yahoo.com, msn.com, rumble.com and harrypotter.com have a large blast radius.
 ! State media entries denote state ownership/control or documented state alignment, not automatic falsity of every report.
 ! Gender-critical entries are an editorial category; SPLC anti-LGBTQ designation is claimed only in the explicitly marked subsection.
-! Evidence sources accessed 2026-12-30: Belltower.News, Correctiv, Psiram, Kontrast, DÖW, stopptdierechten.at, ISD, AP, PolitiFact, Snopes, Full Fact, MBFC, SPLC and official outlet sites.
+! Evidence sources accessed 2026-12-31: Belltower.News, Correctiv, Psiram, NewsGuard, Kontrast, DÖW, stopptdierechten.at, ISD, AP, PolitiFact, Snopes, Full Fact, MBFC, SPLC, ADL, GLAAD, HRC, Media Matters and official outlet sites.
 ! Source index: https://www.splcenter.org/resources/extremist-files/ | https://www.isdglobal.org/ | https://correctiv.org/ | https://belltower.news/ | https://kontrast.at/ | https://www.doew.at/
 
 ! ===== 1. Verschwörungs-/Schwurbel-Seiten (DACH) =====
@@ -87,6 +87,7 @@
 ||antaios.de^
 ||jungeuropa.de^
 ||staatspolitik.de^
+||zuerst.de^
 
 ! ===== 3. Rechte Medien (AT / CH) =====
 ||wochenblick.at^
@@ -278,6 +279,12 @@
 ||lindelltv.com^
 ||welcometofrank.com^
 
+! --- Additions — documented conspiracy figures and affiliated platforms ---
+! MBFC rates davidicke.com as conspiracy-level pseudoscience; SPLC Hatewatch and ADL document rense.com; banned.video is the video platform of Infowars/Alex Jones.
+||davidicke.com^
+||rense.com^
+||banned.video^
+
 ! ===== 9. Staatliche Desinformations-/Propaganda-Outlets =====
 ||rt.com^
 ||de.rt.com^
@@ -296,6 +303,16 @@
 ! GlobalBridge was verified live and documented as pro-Kremlin by Swiss reporting.
 ! NewsFront/SouthFront suggestions were removed after independent NXDOMAIN checks.
 ||globalbridge.ch^
+
+! --- Additions — documented German-language pro-Russian disinformation portals ---
+! Correctiv (2026-02-16) documents rtde.org as an active RT DE mirror domain; Psiram/NewsGuard list the anonymous portals below, assessed as part of the Storm-1516 influence operation.
+||rtde.org^
+||berlinertageblatt.de^
+||berlinertageszeitung.com^
+||anderemeinung.de^
+||ausdemueberall.de^
+||b-blatt.de^
+||nrtv.online^
 
 ! --- Additions — Russian state-owned / state-controlled media ---
 ||tass.ru^
@@ -457,6 +474,7 @@
 ||order-order.com^
 ||ukcolumn.org^
 ||off-guardian.org^
+||theconservativewoman.com^
 
 ! ===== 13. Dokumentierte extremistische / hasserfüllte / belästigende Websites (INT) =====
 
@@ -476,6 +494,7 @@
 ||castrum.at^
 ||fiume-magazin.com^
 ||ares-verlag.com^
+||vdare.com^
 
 ! --- Additions — extremist-associated / harassment platforms ---
 ! Platform-wide blocks; these entries are not assertions about every user or post.
