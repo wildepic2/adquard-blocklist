@@ -12,9 +12,6 @@
 ! Evidence sources accessed 2026-12-30: Belltower.News, Correctiv, Psiram, Kontrast, DÖW, stopptdierechten.at, ISD, AP, PolitiFact, Snopes, Full Fact, MBFC, SPLC and official outlet sites.
 ! Source index: https://www.splcenter.org/resources/extremist-files/ | https://www.isdglobal.org/ | https://correctiv.org/ | https://belltower.news/ | https://kontrast.at/ | https://www.doew.at/
 
-! ===== 0. Supplied exception and uncategorized supplied rule =====
-@@||tinder.com^
-||single-baltic-lady.com^
 ! ===== 1. Verschwörungs-/Schwurbel-Seiten (DACH) =====
 ||rubikon.news^
 ||manova.news^
