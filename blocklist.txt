@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Comprehensive Blocklist — Conspiracy, Right-Wing, Extremist, Disinfo (DACH+HU+US+UK+INT)
 ! Description: Umfassende Blockliste: Verschwörungsseiten, Esoterik/Schwurbel, rechte Medien, Boulevard, Websites extremistischer Parteien, staatliche Propaganda und dokumentierte Falschmeldungs-/Clickbait-Seiten
-! Version: 2.1.0
+! Version: 2.2.0
 ! Last updated: 2026-12-31
 ! Scope: Curated expansion of the supplied v1 list; all supplied rules and the Tinder exception are preserved.
 ! Additions exclude official/civic/general-interest sites, ordinary mainstream outlets, parked/hijacked domains and unverified bulk-list imports.
@@ -116,6 +116,7 @@
 ||nfz.at^
 ||austriafirst.at^
 ||rtv.news^
+||der-eckart.at^
 
 ! ===== 4. Österreich / Schweiz: Boulevard / Tabloids =====
 ||krone.at^
@@ -123,6 +124,7 @@
 ||oe24.at^
 ||blick.ch^
 ||blick.com^
+||20min.ch^
 
 ! ===== 5. Ungarn: rechts / ehemals regierungsnah / rechtsextrem =====
 ||origo.hu^
@@ -160,6 +162,7 @@
 ||hungarianconservative.com^
 ||hungarytoday.hu^
 ||alfahir.hu^
+||feol.hu^
 
 ! --- Additions — documented Hungarian radical-right media ---
 ! Magyar Forum is a historic radical-right outlet; the domain was verified live but its historical status is noted.
@@ -189,6 +192,7 @@
 ||unseroesterreich.at^
 ||hvim.hu^
 ||betyarsereg.hu^
+||oelm.at^
 
 ! ===== 7. US rechte / rechtspopulistische Medien (Äquivalente zu 2) =====
 ||breitbart.com^
@@ -284,6 +288,7 @@
 ||davidicke.com^
 ||rense.com^
 ||banned.video^
+||leohohmann.com^
 
 ! ===== 9. Staatliche Desinformations-/Propaganda-Outlets =====
 ||rt.com^
@@ -313,8 +318,10 @@
 ||ausdemueberall.de^
 ||b-blatt.de^
 ||nrtv.online^
+||presseneu.de^
 
 ! --- Additions — Russian state-owned / state-controlled media ---
+! Lenta.ru/Gazeta.ru etc. added per documented Kremlin interference and state-linked ownership (2014 leadership purge reporting; Rambler/Sberbank; Izvestia state ownership).
 ||tass.ru^
 ||rg.ru^
 ||vesti.ru^
@@ -324,6 +331,12 @@
 ||tvzvezda.ru^
 ||rbth.com^
 ||sputnikglobe.com^
+||lenta.ru^
+||gazeta.ru^
+||iz.ru^
+||pravda.ru^
+||kp.ru^
+||mk.ru^
 
 ! --- Additions — Chinese state / party media ---
 ||news.cn^
@@ -459,6 +472,7 @@
 ||buzzfeednews.com^
 ||huffpost.com^
 ||msn.com^
+||drudgereport.com^
 
 ! ===== 12. UK rechte / Boulevard =====
 ||express.co.uk^
@@ -475,6 +489,7 @@
 ||ukcolumn.org^
 ||off-guardian.org^
 ||theconservativewoman.com^
+||westmonster.com^
 
 ! ===== 13. Dokumentierte extremistische / hasserfüllte / belästigende Websites (INT) =====
 
@@ -495,6 +510,7 @@
 ||fiume-magazin.com^
 ||ares-verlag.com^
 ||vdare.com^
+||americanfreepress.net^
 
 ! --- Additions — extremist-associated / harassment platforms ---
 ! Platform-wide blocks; these entries are not assertions about every user or post.
