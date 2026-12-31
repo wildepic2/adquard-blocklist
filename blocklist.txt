@@ -58,6 +58,7 @@
 ||massvoll.swiss^
 ||verfassungsfreunde.ch^
 ||wirbestimmen.ch^
+
 ! ===== 2. Rechte / rechtspopulistische Medien & Boulevard (DE) =====
 ||pi-news.net^
 ||compact-online.de^
@@ -86,6 +87,7 @@
 ||antaios.de^
 ||jungeuropa.de^
 ||staatspolitik.de^
+
 ! ===== 3. Rechte Medien (AT / CH) =====
 ||wochenblick.at^
 ||exxpress.at^
@@ -113,12 +115,14 @@
 ||nfz.at^
 ||austriafirst.at^
 ||rtv.news^
+
 ! ===== 4. Österreich / Schweiz: Boulevard / Tabloids =====
 ||krone.at^
 ||heute.at^
 ||oe24.at^
 ||blick.ch^
 ||blick.com^
+
 ! ===== 5. Ungarn: rechts / ehemals regierungsnah / rechtsextrem =====
 ||origo.hu^
 ||magyarnemzet.hu^
@@ -161,6 +165,7 @@
 ||magyarjelen.hu^
 ||szentkoronaradio.hu^
 ||magyarforum.hu^
+
 ! ===== 6. Websites rechtsextremer / radikal rechter Parteien =====
 ||afd.de^
 ||npd.de^
@@ -183,6 +188,7 @@
 ||unseroesterreich.at^
 ||hvim.hu^
 ||betyarsereg.hu^
+
 ! ===== 7. US rechte / rechtspopulistische Medien (Äquivalente zu 2) =====
 ||breitbart.com^
 ||dailycaller.com^
@@ -208,6 +214,7 @@
 ||soundofhope.org^
 ||newsbusters.org^
 ||dailysignal.com^
+
 ! ===== 8. US Verschwörungs-/Fringe-Seiten & Alt-Video (Äquivalente zu 1) =====
 ||infowars.com^
 ||thegatewaypundit.com^
@@ -270,6 +277,7 @@
 ||locals.com^
 ||lindelltv.com^
 ||welcometofrank.com^
+
 ! ===== 9. Staatliche Desinformations-/Propaganda-Outlets =====
 ||rt.com^
 ||de.rt.com^
@@ -412,6 +420,7 @@
 ||kpl.gov.la^
 ||pasaxon.org.la^
 ||akp.gov.kh^
+
 ! ===== 10. Dokumentierte Falschmeldungs-/Clickbait-Seiten =====
 ||dailywire.com^
 ||ijr.com^
@@ -425,6 +434,7 @@
 ||theexpose.uk^
 ||vtforeignpolicy.com^
 ||wakingtimes.com^
+
 ! ===== 11. MSN / Clickbait-Aggregatoren / Boulevard (US) =====
 ||yahoo.com^
 ||aol.com^
@@ -432,6 +442,7 @@
 ||buzzfeednews.com^
 ||huffpost.com^
 ||msn.com^
+
 ! ===== 12. UK rechte / Boulevard =====
 ||express.co.uk^
 ||thesun.co.uk^
@@ -471,7 +482,8 @@
 ||8kun.top^
 ||kiwifarms.net^
 
-! ===== Anti-LGBTQ / Anti-Trans / Gender-Kritische Seiten (FINAL) =====
+! ===== 14. Anti-LGBTQ / Anti-Trans / Gender-Kritische Seiten =====
+
 ! --- International (EN) ---
 ||reduxx.info^
 ||4thwavenow.com^
@@ -522,6 +534,7 @@
 ||rethinkime.org^
 ||thoughtfultherapists.org^
 ||inspiredteentherapy.com^
+
 ! --- Deutschland ---
 ||emma.de^
 ||gendercritical.blogspot.com^
@@ -529,6 +542,7 @@
 ||maninthmiddle.blogspot.com^
 ||jungsundmaedchen.wordpress.com^
 ||transteens-sorge-berechtigt.net^
+
 ! --- Österreich ---
 ||eggoe.at^
 ||rogdoe.at^
@@ -536,9 +550,11 @@
 ||familienallianz.net^
 ||teenstar.at^
 ||familienforum.at^
+
 ! --- Schweiz ---
 ||amqg.ch^
 ||amqg-aufg.org^
+
 ! --- Belgien / Brasilien / Kanada / Frankreich / NZ / Norwegen / Schweden ---
 ||cryforrecognition.be^
 ||nocorpocerto.net^
@@ -552,11 +568,13 @@
 ||genid.se^
 ||genderpunt.nl^
 ||voorzij.nl^
+
 ! --- Ungarn ---
 ||forbidden-colours.com^
 ||ellenpont.hu^
 ||vdta.hu^
 ||vdtablog.hu^
+
 ! --- Anti-LGBTQ-Organisationen (SPLC/EPF-dokumentiert) ---
 ||adfinternational.org^
 ||citizengo.org^
@@ -570,7 +588,8 @@
 ||demofueralle.blog^
 ||familien-schutz.de^
 ||xn--aufgeklrt-12a.info^
-! --- Harry Potter gives money to JK Rowling what support anti trans campaigns ---
+
+! --- Harry-Potter-Fanportal (Einnahmen finanzieren J.K. Rowlings Anti-Trans-Kampagnen) ---
 ||harrypotter.com^
 
 ! --- Additions — named-monitor documented anti-LGBTQ organizations ---
