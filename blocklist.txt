@@ -3,7 +3,6 @@
 ! Description: Umfassende Blockliste: Verschwörungsseiten, Esoterik/Schwurbel, rechte Medien, Boulevard, Websites extremistischer Parteien, staatliche Propaganda und dokumentierte Falschmeldungs-/Clickbait-Seiten
 ! Version: 2.2.0
 ! Last updated: 2026-12-31
-! Scope: Curated expansion of the supplied v1 list; all supplied rules and the Tinder exception are preserved.
 ! Additions exclude official/civic/general-interest sites, ordinary mainstream outlets, parked/hijacked domains and unverified bulk-list imports.
 ! Editorial warning: political categorization is not a claim that every article or user is false, extremist or harmful.
 ! Domain rules block entire sites and usually their subdomains; broad supplied rules such as yahoo.com, msn.com, rumble.com and harrypotter.com have a large blast radius.
